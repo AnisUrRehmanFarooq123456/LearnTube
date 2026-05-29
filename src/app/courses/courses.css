@@ -1,0 +1,132 @@
+.section {
+    min-height: 100vh;
+    padding: 5rem 0;
+    background: linear-gradient(to bottom right, #f9fafb, #ffffff, #f3f4f6);
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 3rem;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 3rem;
+    position: relative;
+}
+
+.section-title::after {
+    content: "";
+    width: 100px;
+    height: 4px;
+    background: linear-gradient(to right, #dc2626, #ef4444);
+    display: block;
+    margin: 15px auto 0;
+    border-radius: 999px;
+}
+
+.grid {
+    display: grid;
+    gap: 2rem;
+}
+
+.grid-3 {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.card {
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+.animate-in {
+    animation: fadeUp 0.6s ease both;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.view-more-wrapper {
+    text-align: center;
+    margin-top: 2.5rem;
+}
+
+.view-more-btn {
+    padding: 12px 32px;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    border-radius: 999px;
+    color: #ffffff;
+    background: linear-gradient(135deg, #dc2626, #ef4444);
+    box-shadow: 0 10px 20px rgba(220, 38, 38, 0.25);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    letter-spacing: 0.5px;
+}
+
+.view-more-btn:hover {
+    background: darkred;
+    transform: translateY(-3px);
+    box-shadow: 0 15px 30px rgba(220, 38, 38, 0.35);
+}
+
+.view-more-btn:active {
+    transform: scale(0.96);
+}
+
+.view-more-btn::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -80%;
+    width: 60%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.25);
+    transform: skewX(-20deg);
+}
+
+.view-more-btn:hover::after {
+    animation: shine 0.8s ease forwards;
+}
+
+@keyframes shine {
+    100% {
+        left: 130%;
+    }
+}
+
+@media (max-width: 768px) {
+    .section {
+        padding: 4rem 0;
+    }
+
+    .section-title {
+        font-size: 2.2rem;
+    }
+
+    .grid-3 {
+        grid-template-columns: 1fr;
+    }
+
+    .view-more-btn {
+        width: 80%;
+    }
+}
