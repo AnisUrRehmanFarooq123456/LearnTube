@@ -131,6 +131,10 @@
     border-radius: 8px;
     text-decoration: none;
 }
+.open-btn:hover{
+    color: white;
+    background-color: #ab1818;
+}
 
 /* VIEW MORE BUTTON */
 .view-more-wrapper {

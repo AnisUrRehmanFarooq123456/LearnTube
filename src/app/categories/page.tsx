@@ -61,8 +61,10 @@ const Categories = () => {
               <div className="course-info">
                 <h3>{course.title}</h3>
                 <p>{course.description}</p>
-                <a href={course.channel} target="_blank" className="open-btn">
-                  Watch Playlist
+                <a href={`/courses/${course.id}`} className="open-btn">
+                  {/* <Link href={`/courses/${course.id}`}> */}
+                    View Details
+                  {/* </Link> */}
                 </a>
               </div>
             </div>
